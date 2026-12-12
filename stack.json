@@ -1,8 +1,9 @@
 {
   "version": 5,
-  "prev": "0dce288849fbe07a8f25c7bf4b08fa6eeccb0f8d",
-  "head": "4bd20cbc1f3a4d3955724b7d2c0a52abecaa4869",
-  "applied": [
+  "prev": "1d4207ef75d366d24fea9bbd242f549f58c80221",
+  "head": "7fb89283d19ea22e640cd21abfb12324ca4ddc74",
+  "applied": [],
+  "unapplied": [
     "nosystem",
     "gccbug-newxx",
     "depr",
@@ -10,31 +11,30 @@
     "stdfmt",
     "geoConst"
   ],
-  "unapplied": [],
   "hidden": [
     "ci"
   ],
   "patches": {
-    "ci": {
-      "oid": "7d45d679a79967ca540030b45e2e5161423867a9"
-    },
-    "depr": {
-      "oid": "9df3c62e944a5685190542d0b1ba92ced3cca4c7"
+    "nosystem": {
+      "oid": "81e66285d44af6316bd26c97a3545c9240e3a77a"
     },
     "gccbug-newxx": {
       "oid": "df81d5fc42aac58de13bbc3991632d37800ffa97"
     },
-    "geoConst": {
-      "oid": "4bd20cbc1f3a4d3955724b7d2c0a52abecaa4869"
+    "depr": {
+      "oid": "9df3c62e944a5685190542d0b1ba92ced3cca4c7"
     },
     "include": {
       "oid": "dc06f60a9f8b01ed19e86339f0598239630355f2"
     },
-    "nosystem": {
-      "oid": "81e66285d44af6316bd26c97a3545c9240e3a77a"
-    },
     "stdfmt": {
       "oid": "f8fefa0c2ddc1273117954e2cfb6b50c81062318"
+    },
+    "geoConst": {
+      "oid": "4bd20cbc1f3a4d3955724b7d2c0a52abecaa4869"
+    },
+    "ci": {
+      "oid": "7d45d679a79967ca540030b45e2e5161423867a9"
     }
   }
 }
