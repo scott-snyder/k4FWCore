@@ -169,7 +169,7 @@ StatusCode IOSvc::selectCategoriesToCopy() {
   if (m_copyInputCategories.empty()) {
     return StatusCode::SUCCESS;
   }
-  const bool copyAll = std::ranges::find(m_copyInputCategories, "*") != m_copyInputCategories.end();
+  const bool copyAll = std::ranges::find(m_copyInputCategories, std::string("*")) != m_copyInputCategories.end();
   if (copyAll && m_copyInputCategories.size() > 1) {
     error() << "CopyInputCategories: '*' selects all categories and cannot be combined with explicit category names"
             << endmsg;
