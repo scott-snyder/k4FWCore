@@ -1,14 +1,15 @@
 {
   "version": 5,
-  "prev": "0409aaec956d37e105ebcaa1274ea6389d1a73c3",
-  "head": "2a0b28c37a0da582c665cf94e4af00dc6118e6f9",
+  "prev": "5936e957e014f3eac2ea9db52364b2cddb1d4bea",
+  "head": "3a0bdbb4ca03dc78149731d5b011e9f15efec65a",
   "applied": [
     "nosystem",
     "gccbug-newxx",
     "depr",
     "include",
     "stdfmt",
-    "geoConst"
+    "geoConst",
+    "cxx26"
   ],
   "unapplied": [],
   "hidden": [
@@ -32,6 +33,9 @@
     },
     "geoConst": {
       "oid": "2a0b28c37a0da582c665cf94e4af00dc6118e6f9"
+    },
+    "cxx26": {
+      "oid": "3a0bdbb4ca03dc78149731d5b011e9f15efec65a"
     },
     "ci": {
       "oid": "7d45d679a79967ca540030b45e2e5161423867a9"
